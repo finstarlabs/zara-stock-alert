@@ -1,458 +1,584 @@
 [
-  {
-    "name": "Джинсы ZW Collection с высокой посадкой, прямые (средне-синие)",
-    "url": "https://www.zara.com/us/en/zw-collection-high-rise-straight-fit-jeans-p09632041.html",
-    "sizes": [
-      "30"
-    ]
-  },
-  {
-    "name": "Джинсы ZW Collection с высокой посадкой, прямые (синие)",
-    "url": "https://www.zara.com/us/en/zw-collection-high-rise-straight-fit-jeans-p06840269.html",
-    "sizes": [
-      "30"
-    ]
-  },
-  {
-    "name": "Джинсы Z1975 со средней посадкой, прямые, с заклёпками (светло-синие)",
-    "url": "https://www.zara.com/us/en/z1975-mid-rise-straight-studded-jeans-p00108230.html",
-    "sizes": [
-      "30"
-    ]
-  },
-  {
-    "name": "Джинсы Z1975 с высокой посадкой, длинные (белые)",
-    "url": "https://www.zara.com/us/en/z1975-high-rise-regular-long-length-jeans-p08228021.html",
-    "sizes": [
-      "30"
-    ]
-  },
-  {
-    "name": "Джинсы TRF baggy со средней посадкой, со стразами (синие)",
-    "url": "https://www.zara.com/us/en/mid-rise-baggy-fit-rhinestone-jeans-p08727216.html",
-    "sizes": [
-      "30"
-    ]
-  },
-  {
-    "name": "Джинсы ZW Collection с высокой посадкой, прямые (индиго)",
-    "url": "https://www.zara.com/us/en/zw-collection-high-rise-straight-fit-jeans-p06840045.html",
-    "sizes": [
-      "30"
-    ]
-  },
-  {
-    "name": "Джинсы Z1975 прямые с высокой посадкой, длинные (синие)",
-    "url": "https://www.zara.com/us/en/z1975-straight-high-rise-long-length-jeans-p08228024.html",
-    "sizes": [
-      "30"
-    ]
-  },
-  {
-    "name": "Кардиган из 100% шерсти с V-вырезом, extra-soft (красный)",
-    "url": "https://www.zara.com/us/en/extra-soft-100-wool-v-neck-cardigan-p09598102.html",
-    "sizes": [
-      "M",
-      "L"
-    ]
-  },
-  {
-    "name": "Лоферы замшевые с эффектом меха (бежевые)",
-    "url": "https://www.zara.com/us/en/suede-loafers-with-faux-fur-p12553810.html",
-    "sizes": [
-      "7.5",
-      "8"
-    ]
-  },
-  {
-    "name": "Лоферы замшевые плоские (коричневые)",
-    "url": "https://www.zara.com/us/en/suede-flat-loafers-p12500810.html",
-    "sizes": [
-      "7.5",
-      "8"
-    ]
-  },
-  {
-    "name": "Свитер трикотажный с высоким горлом (экрю)",
-    "url": "https://www.zara.com/us/en/zip-up-knit-sweater-p05536027.html?v1=620348433",
-    "sizes": [
-      "M",
-      "L"
-    ]
-  },
-  {
-    "name": "Свитер трикотажный на молнии (в полоску)",
-    "url": "https://www.zara.com/us/en/zip-up-knit-sweater-p05536027.html",
-    "sizes": [
-      "M",
-      "L"
-    ]
-  },
-  {
-    "name": "Балетки кожаные (молочно-белые)",
-    "url": "https://www.zara.com/us/en/leather-ballet-flats-p11504710.html",
-    "sizes": [
-      "7.5"
-    ]
-  },
-  {
-    "name": "Туфли на каблуке с эффектом кроше (молочно-белые)",
-    "url": "https://www.zara.com/us/en/crochet-effect-heeled-shoes-p12224710.html",
-    "sizes": [
-      "7.5"
-    ]
-  },
-  {
-    "name": "Сандалии кожаные плоские (белые)",
-    "url": "https://www.zara.com/us/en/leather-slingback-sandals-p13616810.html",
-    "sizes": [
-      "7.5"
-    ]
-  },
-  {
-    "name": "Лоферы замшевые плоские (синие)",
-    "url": "https://www.zara.com/us/en/flat-suede-loafers-p12560810.html",
-    "sizes": [
-      "7.5",
-      "8"
-    ]
-  },
-  {
-    "name": "Ботильоны на подкладке из искусственного меха (песочно-коричневые)",
-    "url": "https://www.zara.com/us/en/faux-shearling-lined-ankle-boots-p15601810.html",
-    "sizes": [
-      "7.5"
-    ]
-  },
-  {
-    "name": "Ботильоны плоские (чёрные)",
-    "url": "https://www.zara.com/us/en/flat-ankle-boots-p13135810.html",
-    "sizes": [
-      "7.5"
-    ]
-  },
-  {
-    "name": "Туфли кожаные плоские (чёрные)",
-    "url": "https://www.zara.com/us/en/leather-flat-shoes-p11512810.html",
-    "sizes": [
-      "7.5"
-    ]
-  },
-  {
-    "name": "Балетки с заклёпками (чёрные)",
-    "url": "https://www.zara.com/us/en/studded-ballet-flats-p13562810.html",
-    "sizes": [
-      "7.5"
-    ]
-  },
-  {
-    "name": "Платье миди из экокожи с подплечниками (экрю)",
-    "url": "https://www.zara.com/us/en/leather-effect-midi-dress-with-shoulder-pads-p04387237.html",
-    "sizes": [
-      "M",
-      "L"
-    ]
-  },
-  {
-    "name": "Платье миди с асимметричным вырезом (фиолетовое)",
-    "url": "https://www.zara.com/us/en/asymmetric-neckline-midi-dress-p05039482.html",
-    "sizes": [
-      "L",
-      "M"
-    ]
-  },
-  {
-    "name": "Платье миди атласное (мягкое золото)",
-    "url": "https://www.zara.com/us/en/satin-midi-dress-p08601399.html",
-    "sizes": [
-      "M",
-      "L"
-    ]
-  },
-  {
-    "name": "Свитер с эффектом браширования, аргайл (экрю/бежевый)",
-    "url": "https://www.zara.com/us/en/brushed-argyle-knit-jumper-p05755111.html",
-    "sizes": [
-      "M",
-      "L"
-    ]
-  },
-  {
-    "name": "Свитер трикотажный аргайл (разноцветный)",
-    "url": "https://www.zara.com/us/en/argyle-knit-sweater-p05755110.html",
-    "sizes": [
-      "M",
-      "L"
-    ]
-  },
-  {
-    "name": "Свитер трикотажный с бусинами-камнями (бордовый)",
-    "url": "https://www.zara.com/us/en/beaded-jewel-knit-sweater-p03920629.html",
-    "sizes": [
-      "M",
-      "L"
-    ]
-  },
-  {
-    "name": "Худи на молнии (антрацитовый)",
-    "url": "https://www.zara.com/us/en/zip-up-hoodie-p03199800.html?v1=592144176",
-    "sizes": [
-      "M",
-      "L"
-    ]
-  },
-  {
-    "name": "Поло трикотажное в полоску (принт)",
-    "url": "https://www.zara.com/us/en/striped-knit-polo-p03653015.html",
-    "sizes": [
-      "M",
-      "L"
-    ]
-  },
-  {
-    "name": "Футболка с тиснёным бантом (устрично-белая)",
-    "url": "https://www.zara.com/us/en/bow-detail-t-shirt-p04805121.html",
-    "sizes": [
-      "M",
-      "L"
-    ]
-  },
-  {
-    "name": "Свитер-поло трикотажный в полоску с подплечниками (бело-красный)",
-    "url": "https://www.zara.com/us/en/striped-knit-polo-sweater-with-shoulder-pads-p05536209.html",
-    "sizes": [
-      "M",
-      "L"
-    ]
-  },
-  {
-    "name": "Жилет шерстяной с асимметричным низом (серый)",
-    "url": "https://www.zara.com/us/en/wool-blend-vest-with-asymmetrical-hem-p06427105.html",
-    "sizes": [
-      "M",
-      "L"
-    ]
-  },
-  {
-    "name": "Топ мягкий с металлической фурнитурой (экрю)",
-    "url": "https://www.zara.com/us/en/soft-top-with-metallic-detail-p00264723.html",
-    "sizes": [
-      "M",
-      "L"
-    ]
-  },
-  {
-    "name": "Топ асимметричный драпированный (тёмно-коричневый)",
-    "url": "https://www.zara.com/us/en/asymmetrical-draped-top-p05039857.html",
-    "sizes": [
-      "M",
-      "L"
-    ]
-  },
-  {
-    "name": "Топ драпированный с фурнитурой (устрично-белый)",
-    "url": "https://www.zara.com/us/en/draped-top-with-hardware-p01165476.html",
-    "sizes": [
-      "L",
-      "M"
-    ]
-  },
-  {
-    "name": "Рубашка оверсайз в клетку (тёмно-синяя)",
-    "url": "https://www.zara.com/us/en/plaid-oversized-shirt-p06929360.html",
-    "sizes": [
-      "M",
-      "L"
-    ]
-  },
-  {
-    "name": "Жакет букле (средний экрю)",
-    "url": "https://www.zara.com/us/en/boucle-jacket-p04344621.html",
-    "sizes": [
-      "M",
-      "L"
-    ]
-  },
-  {
-    "name": "Блейзер структурированный в клетку (чёрно-белый)",
-    "url": "https://www.zara.com/us/en/structured-plaid-blazer-p07974110.html",
-    "sizes": [
-      "M",
-      "L"
-    ]
-  },
-  {
-    "name": "Блейзер ZW Collection приталенный (тёмно-серый)",
-    "url": "https://www.zara.com/us/en/zw-collection-fitted-blazer-p07315833.html",
-    "sizes": [
-      "L",
-      "M"
-    ]
-  },
-  {
-    "name": "Блейзер ZW Collection шерстяной прямой (бежевый меланж)",
-    "url": "https://www.zara.com/us/en/wool-blend-straight-blazer-zw-collection-p07101886.html",
-    "sizes": [
-      "M",
-      "L"
-    ]
-  },
-  {
-    "name": "Блейзер ZW Collection из 100% шерсти в клетку (разноцветный)",
-    "url": "https://www.zara.com/us/en/100-wool-checked-blazer-zw-collection-p03811282.html",
-    "sizes": [
-      "M",
-      "L"
-    ]
-  },
-  {
-    "name": "Юбка миди из экокожи (бордовая)",
-    "url": "https://www.zara.com/us/en/leather-effect-midi-skirt-p04387250.html",
-    "sizes": [
-      "M",
-      "L"
-    ]
-  },
-  {
-    "name": "Юбка миди ZW Collection с пайетками (коричнево-серая)",
-    "url": "https://www.zara.com/us/en/zw-collection-sequin-midi-skirt-p02488241.html",
-    "sizes": [
-      "M",
-      "L"
-    ]
-  },
-  {
-    "name": "Юбка миди кружевная на запах (устрично-белая)",
-    "url": "https://www.zara.com/us/en/lace-wrap-midi-skirt-p08036128.html",
-    "sizes": [
-      "M",
-      "L"
-    ]
-  },
-  {
-    "name": "Юбка миди ZW Collection кружевная (чёрная)",
-    "url": "https://www.zara.com/us/en/zw-collection-lace-midi-skirt-p06698931.html",
-    "sizes": [
-      "L",
-      "M"
-    ]
-  },
-  {
-    "name": "Юбка миди ZW Collection с принтом (разноцветная)",
-    "url": "https://www.zara.com/us/en/zw-collection-printed-midi-skirt-p06696025.html",
-    "sizes": [
-      "L",
-      "M"
-    ]
-  },
-  {
-    "name": "Юбка миди ZW Collection с бусинами (светло-серая)",
-    "url": "https://www.zara.com/us/en/zw-collection-beaded-midi-skirt-p04772205.html",
-    "sizes": [
-      "M",
-      "L"
-    ]
-  },
-  {
-    "name": "Юбка миди ZW Collection с принтом (серо-коричневая)",
-    "url": "https://www.zara.com/us/en/zw-collection-printed-midi-skirt-p06560023.html",
-    "sizes": [
-      "M",
-      "L"
-    ]
-  },
-  {
-    "name": "Юбка ZW Collection кружевная (чёрная)",
-    "url": "https://www.zara.com/us/en/zw-collection-lace-skirt-p06695983.html",
-    "sizes": [
-      "L",
-      "M"
-    ]
-  },
-  {
-    "name": "Юбка миди трикотажная на резинке (тёмно-синяя)",
-    "url": "https://www.zara.com/us/en/elastic-waist-knit-midi-skirt-p02142031.html",
-    "sizes": [
-      "M",
-      "L"
-    ]
-  },
-  {
-    "name": "Брюки флисовые на шнурке (антрацитовые)",
-    "url": "https://www.zara.com/us/en/drawstring-sweatpants-p03199801.html?v1=550292795",
-    "sizes": [
-      "M",
-      "L"
-    ]
-  },
-  {
-    "name": "Пальто длинное из искусственного меха (тёмно-коричневое)",
-    "url": "https://www.zara.com/us/en/faux-shearling-long-coat-p01255730.html",
-    "sizes": [
-      "M",
-      "L"
-    ]
-  },
-  {
-    "name": "Анорак пуховый водоотталкивающий с капюшоном и перчатками (чёрный)",
-    "url": "https://www.zara.com/us/en/water-repellent-70-down-30-feather-hoodie-anorak-with-gloves-p04749815.html",
-    "sizes": [
-      "M",
-      "L"
-    ]
-  },
-  {
-    "name": "Анорак прорезиненный ветрозащитный с капюшоном (чёрный)",
-    "url": "https://www.zara.com/us/en/rubberized-hoodie-anorak-windproof-p03046235.html",
-    "sizes": [
-      "M",
-      "L"
-    ]
-  },
-  {
-    "name": "Кепка структурированная из 100% шерсти (зелёная)",
-    "url": "https://www.zara.com/us/en/100-wool-structured-cap-p00653256.html",
-    "sizes": [
-      "S-M"
-    ]
-  },
-  {
-    "name": "Балаклава трикотажная в рубчик (бежевая)",
-    "url": "https://www.zara.com/us/en/rib-knit-balaclava-p05987205.html?v1=617320944",
-    "sizes": [
-      "M"
-    ]
-  },
-  {
-    "name": "Кардиган трикотажный на пуговицах (синий)",
-    "url": "https://www.zara.com/us/en/button-up-knit-jumper-p02142132.html",
-    "sizes": [
-      "M",
-      "L"
-    ]
-  },
-  {
-    "name": "Топ трикотажный комбинированный (коричнево-экрю)",
-    "url": "https://www.zara.com/us/en/combination-knit-top-p03921011.html",
-    "sizes": [
-      "M",
-      "L"
-    ]
-  },
-  {
-    "name": "Платье миди халтер объёмное в горошек (коричнево-синее)",
-    "url": "https://www.zara.com/us/en/polka-dot-volume-halter-midi-dress-p04772354.html",
-    "sizes": [
-      "L",
-      "M"
-    ]
-  },
-  {
-    "name": "Брюки ZW Collection плиссированные из 100% льна (белые)",
-    "url": "https://www.zara.com/us/en/100-linen-pleated-pants-zw-collection-p04786093.html",
-    "sizes": [
-      "M",
-      "L"
-    ]
-  }
+ {
+  "name": "Кардиган с анималистичным жаккардом (леопардовый)",
+  "url": "https://www.zara.com/us/en/animal-jacquard-cardigan-p09874118.html",
+  "sizes": [
+   "M",
+   "L"
+  ]
+ },
+ {
+  "name": "Свитшот на молнии в полоску (красно-белый)",
+  "url": "https://www.zara.com/us/en/striped-zip-up-sweatshirt-p06145102.html",
+  "sizes": [
+   "M",
+   "L"
+  ]
+ },
+ {
+  "name": "Купальник в полоску со сборкой сбоку (разноцветный)",
+  "url": "https://www.zara.com/us/en/striped-print-swimsuit-with-side-ruching-p02910060.html",
+  "sizes": [
+   "M",
+   "L"
+  ]
+ },
+ {
+  "name": "Купальник с контрастными бретелями (розовый)",
+  "url": "https://www.zara.com/us/en/solid-contrast-strap-swimsuit-p02856211.html",
+  "sizes": [
+   "L",
+   "M"
+  ]
+ },
+ {
+  "name": "Футболка с драпировкой и высокой горловиной (коричневый меланж)",
+  "url": "https://www.zara.com/us/en/draped-high-neck-t-shirt-p03431647.html",
+  "sizes": [
+   "M",
+   "L"
+  ]
+ },
+ {
+  "name": "Футболка с драпировкой и высокой горловиной (чёрная)",
+  "url": "https://www.zara.com/us/en/draped-high-neck-t-shirt-p03431647.html?v1=574902410",
+  "sizes": [
+   "L",
+   "M"
+  ]
+ },
+ {
+  "name": "Топ с двойной драпировкой (бежевый меланж)",
+  "url": "https://www.zara.com/us/en/double-draped-top-p05644839.html",
+  "sizes": [
+   "M",
+   "L"
+  ]
+ },
+ {
+  "name": "Футболка с рельефным цветочным узором (белая)",
+  "url": "https://www.zara.com/us/en/floral-relief-t-shirt-p04805112.html",
+  "sizes": [
+   "M",
+   "L"
+  ]
+ },
+ {
+  "name": "Майка с V-вырезом (устрично-белая)",
+  "url": "https://www.zara.com/us/en/v-neck-tank-top-p02335179.html",
+  "sizes": [
+   "L",
+   "M"
+  ]
+ },
+ {
+  "name": "Майка с V-вырезом (пастельно-жёлтая)",
+  "url": "https://www.zara.com/us/en/v-neck-tank-top-p02335179.html?v1=570993276",
+  "sizes": [
+   "L",
+   "M"
+  ]
+ },
+ {
+  "name": "Майка в рубчик (белая)",
+  "url": "https://www.zara.com/us/en/ribbed-tank-top-p03253301.html",
+  "sizes": [
+   "M",
+   "L"
+  ]
+ },
+ {
+  "name": "Короткий тренч с подплечниками и поясом (светлый кэмел)",
+  "url": "https://www.zara.com/us/en/short-trench-jacket-with-shoulder-pads-and-belt-p06318233.html",
+  "sizes": [
+   "M",
+   "L"
+  ]
+ },
+ {
+  "name": "Купальник с принтом листьев (синий)",
+  "url": "https://www.zara.com/us/en/leaf-print-swimsuit-p02910206.html",
+  "sizes": [
+   "M",
+   "L"
+  ]
+ },
+ {
+  "name": "Купальник однотонный с глубоким вырезом (красный)",
+  "url": "https://www.zara.com/us/en/solid-plunging-swimsuit-p02856216.html",
+  "sizes": [
+   "L",
+   "M"
+  ]
+ },
+ {
+  "name": "Набор парфюмов The Box of Icons EDP 5×15 мл",
+  "url": "https://www.zara.com/us/en/the-box-of-icons-edp-5x15ml--0-5-fl-oz--p20110536.html",
+  "sizes": [
+   "5x15 ml"
+  ]
+ },
+ {
+  "name": "Набор парфюмов Zara Chapter Discovery Set EDP 4×12 мл",
+  "url": "https://www.zara.com/us/en/zara-chapter-discovery-set-edp-4x12-ml-p20110733.html",
+  "sizes": [
+   "4x12 ml"
+  ]
+ },
+ {
+  "name": "Джинсы ZW Collection с высокой посадкой, прямые (средне-синие)",
+  "url": "https://www.zara.com/us/en/zw-collection-high-rise-straight-fit-jeans-p09632041.html",
+  "sizes": [
+   "30"
+  ]
+ },
+ {
+  "name": "Джинсы ZW Collection с высокой посадкой, прямые (синие)",
+  "url": "https://www.zara.com/us/en/zw-collection-high-rise-straight-fit-jeans-p06840269.html",
+  "sizes": [
+   "30"
+  ]
+ },
+ {
+  "name": "Джинсы Z1975 со средней посадкой, прямые, с заклёпками (светло-синие)",
+  "url": "https://www.zara.com/us/en/z1975-mid-rise-straight-studded-jeans-p00108230.html",
+  "sizes": [
+   "30"
+  ]
+ },
+ {
+  "name": "Джинсы Z1975 с высокой посадкой, длинные (белые)",
+  "url": "https://www.zara.com/us/en/z1975-high-rise-regular-long-length-jeans-p08228021.html",
+  "sizes": [
+   "30"
+  ]
+ },
+ {
+  "name": "Джинсы TRF baggy со средней посадкой, со стразами (синие)",
+  "url": "https://www.zara.com/us/en/mid-rise-baggy-fit-rhinestone-jeans-p08727216.html",
+  "sizes": [
+   "30"
+  ]
+ },
+ {
+  "name": "Джинсы ZW Collection с высокой посадкой, прямые (индиго)",
+  "url": "https://www.zara.com/us/en/zw-collection-high-rise-straight-fit-jeans-p06840045.html",
+  "sizes": [
+   "30"
+  ]
+ },
+ {
+  "name": "Джинсы Z1975 прямые с высокой посадкой, длинные (синие)",
+  "url": "https://www.zara.com/us/en/z1975-straight-high-rise-long-length-jeans-p08228024.html",
+  "sizes": [
+   "30"
+  ]
+ },
+ {
+  "name": "Кардиган из 100% шерсти с V-вырезом, extra-soft (красный)",
+  "url": "https://www.zara.com/us/en/extra-soft-100-wool-v-neck-cardigan-p09598102.html",
+  "sizes": [
+   "M",
+   "L"
+  ]
+ },
+ {
+  "name": "Лоферы замшевые с эффектом меха (бежевые)",
+  "url": "https://www.zara.com/us/en/suede-loafers-with-faux-fur-p12553810.html",
+  "sizes": [
+   "7.5",
+   "8"
+  ]
+ },
+ {
+  "name": "Лоферы замшевые плоские (коричневые)",
+  "url": "https://www.zara.com/us/en/suede-flat-loafers-p12500810.html",
+  "sizes": [
+   "7.5",
+   "8"
+  ]
+ },
+ {
+  "name": "Свитер трикотажный с высоким горлом (экрю)",
+  "url": "https://www.zara.com/us/en/zip-up-knit-sweater-p05536027.html?v1=620348433",
+  "sizes": [
+   "M",
+   "L"
+  ]
+ },
+ {
+  "name": "Свитер трикотажный на молнии (в полоску)",
+  "url": "https://www.zara.com/us/en/zip-up-knit-sweater-p05536027.html",
+  "sizes": [
+   "M",
+   "L"
+  ]
+ },
+ {
+  "name": "Балетки кожаные (молочно-белые)",
+  "url": "https://www.zara.com/us/en/leather-ballet-flats-p11504710.html",
+  "sizes": [
+   "7.5"
+  ]
+ },
+ {
+  "name": "Туфли на каблуке с эффектом кроше (молочно-белые)",
+  "url": "https://www.zara.com/us/en/crochet-effect-heeled-shoes-p12224710.html",
+  "sizes": [
+   "7.5"
+  ]
+ },
+ {
+  "name": "Сандалии кожаные плоские (белые)",
+  "url": "https://www.zara.com/us/en/leather-slingback-sandals-p13616810.html",
+  "sizes": [
+   "7.5"
+  ]
+ },
+ {
+  "name": "Лоферы замшевые плоские (синие)",
+  "url": "https://www.zara.com/us/en/flat-suede-loafers-p12560810.html",
+  "sizes": [
+   "7.5",
+   "8"
+  ]
+ },
+ {
+  "name": "Ботильоны на подкладке из искусственного меха (песочно-коричневые)",
+  "url": "https://www.zara.com/us/en/faux-shearling-lined-ankle-boots-p15601810.html",
+  "sizes": [
+   "7.5"
+  ]
+ },
+ {
+  "name": "Ботильоны плоские (чёрные)",
+  "url": "https://www.zara.com/us/en/flat-ankle-boots-p13135810.html",
+  "sizes": [
+   "7.5"
+  ]
+ },
+ {
+  "name": "Туфли кожаные плоские (чёрные)",
+  "url": "https://www.zara.com/us/en/leather-flat-shoes-p11512810.html",
+  "sizes": [
+   "7.5"
+  ]
+ },
+ {
+  "name": "Балетки с заклёпками (чёрные)",
+  "url": "https://www.zara.com/us/en/studded-ballet-flats-p13562810.html",
+  "sizes": [
+   "7.5"
+  ]
+ },
+ {
+  "name": "Платье миди из экокожи с подплечниками (экрю)",
+  "url": "https://www.zara.com/us/en/leather-effect-midi-dress-with-shoulder-pads-p04387237.html",
+  "sizes": [
+   "M",
+   "L"
+  ]
+ },
+ {
+  "name": "Платье миди с асимметричным вырезом (фиолетовое)",
+  "url": "https://www.zara.com/us/en/asymmetric-neckline-midi-dress-p05039482.html",
+  "sizes": [
+   "L",
+   "M"
+  ]
+ },
+ {
+  "name": "Платье миди атласное (мягкое золото)",
+  "url": "https://www.zara.com/us/en/satin-midi-dress-p08601399.html",
+  "sizes": [
+   "M",
+   "L"
+  ]
+ },
+ {
+  "name": "Свитер с эффектом браширования, аргайл (экрю/бежевый)",
+  "url": "https://www.zara.com/us/en/brushed-argyle-knit-jumper-p05755111.html",
+  "sizes": [
+   "M",
+   "L"
+  ]
+ },
+ {
+  "name": "Свитер трикотажный аргайл (разноцветный)",
+  "url": "https://www.zara.com/us/en/argyle-knit-sweater-p05755110.html",
+  "sizes": [
+   "M",
+   "L"
+  ]
+ },
+ {
+  "name": "Свитер трикотажный с бусинами-камнями (бордовый)",
+  "url": "https://www.zara.com/us/en/beaded-jewel-knit-sweater-p03920629.html",
+  "sizes": [
+   "M",
+   "L"
+  ]
+ },
+ {
+  "name": "Худи на молнии (антрацитовый)",
+  "url": "https://www.zara.com/us/en/zip-up-hoodie-p03199800.html?v1=592144176",
+  "sizes": [
+   "M",
+   "L"
+  ]
+ },
+ {
+  "name": "Поло трикотажное в полоску (принт)",
+  "url": "https://www.zara.com/us/en/striped-knit-polo-p03653015.html",
+  "sizes": [
+   "M",
+   "L"
+  ]
+ },
+ {
+  "name": "Футболка с тиснёным бантом (устрично-белая)",
+  "url": "https://www.zara.com/us/en/bow-detail-t-shirt-p04805121.html",
+  "sizes": [
+   "M",
+   "L"
+  ]
+ },
+ {
+  "name": "Свитер-поло трикотажный в полоску с подплечниками (бело-красный)",
+  "url": "https://www.zara.com/us/en/striped-knit-polo-sweater-with-shoulder-pads-p05536209.html",
+  "sizes": [
+   "M",
+   "L"
+  ]
+ },
+ {
+  "name": "Жилет шерстяной с асимметричным низом (серый)",
+  "url": "https://www.zara.com/us/en/wool-blend-vest-with-asymmetrical-hem-p06427105.html",
+  "sizes": [
+   "M",
+   "L"
+  ]
+ },
+ {
+  "name": "Топ мягкий с металлической фурнитурой (экрю)",
+  "url": "https://www.zara.com/us/en/soft-top-with-metallic-detail-p00264723.html",
+  "sizes": [
+   "M",
+   "L"
+  ]
+ },
+ {
+  "name": "Топ асимметричный драпированный (тёмно-коричневый)",
+  "url": "https://www.zara.com/us/en/asymmetrical-draped-top-p05039857.html",
+  "sizes": [
+   "M",
+   "L"
+  ]
+ },
+ {
+  "name": "Топ драпированный с фурнитурой (устрично-белый)",
+  "url": "https://www.zara.com/us/en/draped-top-with-hardware-p01165476.html",
+  "sizes": [
+   "L",
+   "M"
+  ]
+ },
+ {
+  "name": "Рубашка оверсайз в клетку (тёмно-синяя)",
+  "url": "https://www.zara.com/us/en/plaid-oversized-shirt-p06929360.html",
+  "sizes": [
+   "M",
+   "L"
+  ]
+ },
+ {
+  "name": "Жакет букле (средний экрю)",
+  "url": "https://www.zara.com/us/en/boucle-jacket-p04344621.html",
+  "sizes": [
+   "M",
+   "L"
+  ]
+ },
+ {
+  "name": "Блейзер структурированный в клетку (чёрно-белый)",
+  "url": "https://www.zara.com/us/en/structured-plaid-blazer-p07974110.html",
+  "sizes": [
+   "M",
+   "L"
+  ]
+ },
+ {
+  "name": "Блейзер ZW Collection приталенный (тёмно-серый)",
+  "url": "https://www.zara.com/us/en/zw-collection-fitted-blazer-p07315833.html",
+  "sizes": [
+   "L",
+   "M"
+  ]
+ },
+ {
+  "name": "Блейзер ZW Collection шерстяной прямой (бежевый меланж)",
+  "url": "https://www.zara.com/us/en/wool-blend-straight-blazer-zw-collection-p07101886.html",
+  "sizes": [
+   "M",
+   "L"
+  ]
+ },
+ {
+  "name": "Блейзер ZW Collection из 100% шерсти в клетку (разноцветный)",
+  "url": "https://www.zara.com/us/en/100-wool-checked-blazer-zw-collection-p03811282.html",
+  "sizes": [
+   "M",
+   "L"
+  ]
+ },
+ {
+  "name": "Юбка миди из экокожи (бордовая)",
+  "url": "https://www.zara.com/us/en/leather-effect-midi-skirt-p04387250.html",
+  "sizes": [
+   "M",
+   "L"
+  ]
+ },
+ {
+  "name": "Юбка миди ZW Collection с пайетками (коричнево-серая)",
+  "url": "https://www.zara.com/us/en/zw-collection-sequin-midi-skirt-p02488241.html",
+  "sizes": [
+   "M",
+   "L"
+  ]
+ },
+ {
+  "name": "Юбка миди кружевная на запах (устрично-белая)",
+  "url": "https://www.zara.com/us/en/lace-wrap-midi-skirt-p08036128.html",
+  "sizes": [
+   "M",
+   "L"
+  ]
+ },
+ {
+  "name": "Юбка миди ZW Collection кружевная (чёрная)",
+  "url": "https://www.zara.com/us/en/zw-collection-lace-midi-skirt-p06698931.html",
+  "sizes": [
+   "L",
+   "M"
+  ]
+ },
+ {
+  "name": "Юбка миди ZW Collection с принтом (разноцветная)",
+  "url": "https://www.zara.com/us/en/zw-collection-printed-midi-skirt-p06696025.html",
+  "sizes": [
+   "L",
+   "M"
+  ]
+ },
+ {
+  "name": "Юбка миди ZW Collection с бусинами (светло-серая)",
+  "url": "https://www.zara.com/us/en/zw-collection-beaded-midi-skirt-p04772205.html",
+  "sizes": [
+   "M",
+   "L"
+  ]
+ },
+ {
+  "name": "Юбка миди ZW Collection с принтом (серо-коричневая)",
+  "url": "https://www.zara.com/us/en/zw-collection-printed-midi-skirt-p06560023.html",
+  "sizes": [
+   "M",
+   "L"
+  ]
+ },
+ {
+  "name": "Юбка ZW Collection кружевная (чёрная)",
+  "url": "https://www.zara.com/us/en/zw-collection-lace-skirt-p06695983.html",
+  "sizes": [
+   "L",
+   "M"
+  ]
+ },
+ {
+  "name": "Юбка миди трикотажная на резинке (тёмно-синяя)",
+  "url": "https://www.zara.com/us/en/elastic-waist-knit-midi-skirt-p02142031.html",
+  "sizes": [
+   "M",
+   "L"
+  ]
+ },
+ {
+  "name": "Брюки флисовые на шнурке (антрацитовые)",
+  "url": "https://www.zara.com/us/en/drawstring-sweatpants-p03199801.html?v1=550292795",
+  "sizes": [
+   "M",
+   "L"
+  ]
+ },
+ {
+  "name": "Пальто длинное из искусственного меха (тёмно-коричневое)",
+  "url": "https://www.zara.com/us/en/faux-shearling-long-coat-p01255730.html",
+  "sizes": [
+   "M",
+   "L"
+  ]
+ },
+ {
+  "name": "Анорак пуховый водоотталкивающий с капюшоном и перчатками (чёрный)",
+  "url": "https://www.zara.com/us/en/water-repellent-70-down-30-feather-hoodie-anorak-with-gloves-p04749815.html",
+  "sizes": [
+   "M",
+   "L"
+  ]
+ },
+ {
+  "name": "Анорак прорезиненный ветрозащитный с капюшоном (чёрный)",
+  "url": "https://www.zara.com/us/en/rubberized-hoodie-anorak-windproof-p03046235.html",
+  "sizes": [
+   "M",
+   "L"
+  ]
+ },
+ {
+  "name": "Кепка структурированная из 100% шерсти (зелёная)",
+  "url": "https://www.zara.com/us/en/100-wool-structured-cap-p00653256.html",
+  "sizes": [
+   "S-M"
+  ]
+ },
+ {
+  "name": "Балаклава трикотажная в рубчик (бежевая)",
+  "url": "https://www.zara.com/us/en/rib-knit-balaclava-p05987205.html?v1=617320944",
+  "sizes": [
+   "M"
+  ]
+ },
+ {
+  "name": "Кардиган трикотажный на пуговицах (синий)",
+  "url": "https://www.zara.com/us/en/button-up-knit-jumper-p02142132.html",
+  "sizes": [
+   "M",
+   "L"
+  ]
+ },
+ {
+  "name": "Топ трикотажный комбинированный (коричнево-экрю)",
+  "url": "https://www.zara.com/us/en/combination-knit-top-p03921011.html",
+  "sizes": [
+   "M",
+   "L"
+  ]
+ },
+ {
+  "name": "Платье миди халтер объёмное в горошек (коричнево-синее)",
+  "url": "https://www.zara.com/us/en/polka-dot-volume-halter-midi-dress-p04772354.html",
+  "sizes": [
+   "L",
+   "M"
+  ]
+ },
+ {
+  "name": "Брюки ZW Collection плиссированные из 100% льна (белые)",
+  "url": "https://www.zara.com/us/en/100-linen-pleated-pants-zw-collection-p04786093.html",
+  "sizes": [
+   "M",
+   "L"
+  ]
+ }
 ]
